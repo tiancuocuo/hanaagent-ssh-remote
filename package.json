@@ -1,0 +1,9 @@
+{
+  "name": "ssh-remote",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "ssh2": "^1.17.0"
+  }
+}

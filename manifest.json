@@ -1,0 +1,45 @@
+{
+  "manifestVersion": 1,
+  "id": "ssh-remote",
+  "name": "SSH Remote",
+  "version": "0.2.0",
+  "description": "通过 SSH 远程操控主机（Windows/Linux/macOS 自动适配）：连接管理、远程命令执行、文件读写与传输、git 操作。支持多主机并存，以及共享文件夹工作目录自动进入远程模式。",
+  "minAppVersion": "0.170.0",
+  "trust": "restricted",
+  "contributes": {
+    "configuration": {
+      "properties": {
+        "sharePath": {
+          "type": "string",
+          "title": "共享路径（场景A 自动进入远程模式）",
+          "description": "当书桌工作目录是这个共享路径时，会话自动进入该主机的远程模式。直接填路径，如 \\\\Tian\\lx2\\1",
+          "default": ""
+        },
+        "autoHost": {
+          "type": "string",
+          "title": "自动连接主机",
+          "description": "匹配上述共享路径时要连接的主机地址（如 Tian 或公网 IP）",
+          "default": "Tian"
+        },
+        "autoUser": {
+          "type": "string",
+          "title": "自动连接用户名",
+          "default": "tian"
+        },
+        "autoPassword": {
+          "type": "string",
+          "title": "自动连接密码",
+          "description": "用于自动连接的 SSH 密码（敏感字段，仅存本机）",
+          "sensitive": true,
+          "ui": { "control": "password" }
+        },
+        "autoRemoteDir": {
+          "type": "string",
+          "title": "远程工作目录",
+          "description": "进入远程模式后的默认工作目录，如 D:\\LX2\\1",
+          "default": ""
+        }
+      }
+    }
+  }
+}

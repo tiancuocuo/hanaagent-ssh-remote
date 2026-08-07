@@ -1,0 +1,6 @@
+node_modules/
+*.log
+config.json
+plugin-data/
+.DS_Store
+*.local
